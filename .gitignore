@@ -1,0 +1,52 @@
+# Secrets and local credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Licensed / private data
+# Keep all real data out of Git, regardless of file extension.
+data/**
+
+# Allow empty directory placeholders and public sample data if needed.
+!data/
+!data/**/
+!data/**/.gitkeep
+!data/README.md
+!data/sample/**
+!data/sample/**
+
+# Local data dumps outside data/
+downloads/
+exports/
+private/
+vendor_data/
+wrds/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+notebooks/*_executed.ipynb
+notebooks/*_output.ipynb
+
+# Streamlit / dashboard local state
+.streamlit/secrets.toml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

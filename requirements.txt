@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter
+wrds
+google-genai
+tqdm
+pyarrow
